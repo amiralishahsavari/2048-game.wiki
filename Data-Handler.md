@@ -88,4 +88,4 @@ def load_music_state():
 ```
 
 
-<a href="https://hamgit.ir/amrlishah.2006/2048-app/-/wikis/home">بازگشت به صفحه اصلی</a>
+<a href="https://github.com/amiralishahsavari/2048-game/wiki">بازگشت به صفحه اصلی</a>
