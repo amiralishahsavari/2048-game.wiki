@@ -10,6 +10,7 @@
 
 ---
 <div dir="rtl" align="right">
+
 ### گزارش پروژه به سه بخش اصلی تقسیم می‌شود:
 
 ### [بخش اول: اجرای بازی و رابط کاربری (UI - main.py)](https://hamgit.ir/amrlishah.2006/2048-app/-/wikis/UI)
